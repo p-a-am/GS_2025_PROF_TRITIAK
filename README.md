@@ -26,3 +26,24 @@ O projeto atende à **Opção A — Análise de Dados** da Global Solution, conf
 ├── analise_dados.py # Script Python utilizado na análise
 ├── README.md # Documentação completa do projeto
 └── grafico_consumo.png # Gerado automaticamente pelo script
+---
+
+## 🛠️ Tecnologias Utilizadas
+- **Python 3**
+- **Pandas** — Manipulação e análise de dados  
+- **Matplotlib / Seaborn** — Geração de gráficos  
+- **Jupyter ou Google Colab (opcional)**  
+
+---
+
+## ▶️ Como Executar
+1. Baixe ou clone o repositório:
+   git clone https://github.com/seuusuario/projeto-analise-energia.git
+   
+2. Instale as dependências:
+
+pip install pandas matplotlib seaborn
+
+3. Execute o script:
+
+python analise_dados.py
