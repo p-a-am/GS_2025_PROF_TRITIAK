@@ -20,4 +20,9 @@ O projeto atende à **Opção A — Análise de Dados** da Global Solution, conf
 ---
 
 ## 📂 Estrutura do Repositório
-
+📁 projeto-analise-energia
+│
+├── metadata.csv # Arquivo de dados utilizado (entrada)
+├── analise_dados.py # Script Python utilizado na análise
+├── README.md # Documentação completa do projeto
+└── grafico_consumo.png # Gerado automaticamente pelo script
